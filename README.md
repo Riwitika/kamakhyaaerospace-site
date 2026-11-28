@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🚀 Kamakhya Aerospace & Technology
+# Kamakhya Aerospace & Technology
 
 **Official Web Showcase for Space Tech, Agro Intelligence & Aerial Analytics**
 
-A sleek, responsive, aerospace-inspired digital portal representing Kamakhya Services Technology Pvt. Ltd.—driving innovation across space technology, aerial analytics, agricultural intelligence, and sovereign capability development.
+A responsive, aerospace-inspired digital portal representing Kamakhya Services Technology Pvt. Ltd.—driving innovation across space technology, aerial analytics, agricultural intelligence, and sovereign capability development.
 
 ---
 
@@ -17,34 +17,34 @@ A sleek, responsive, aerospace-inspired digital portal representing Kamakhya Ser
 
 <br />
 
-## 🌟 Overview
+## Overview
 
-**Kamakhya Services Technology Pvt. Ltd.** is an indigenous enterprise dedicated to advancing high-impact engineering solutions under the *"Make in India"* vision.
+**Kamakhya Services Technology Pvt. Ltd.** is an indigenous enterprise dedicated to advancing high-impact engineering solutions under the Make in India vision.
 
 This web showcase highlights the organization's core technological divisions:
-- **🛰️ Space Tech & Exploration:** Developing advanced aerospace hardware, telemetry interfaces, and resource capability frameworks.
-- **🌾 Agro Intelligence:** Precision crop monitoring, automated microclimate sensing, and yield optimization algorithms.
-- **🛸 Aerial Analytics & Drone Telemetry:** High-resolution geospatial mapping, aerial multispectral survey pipelines, and remote sensing.
-- **🏥 Biomedical & Surgical Systems:** Critical healthcare engineering and specialized diagnostic instruments.
+- **Space Tech & Exploration:** Developing advanced aerospace hardware, telemetry interfaces, and resource capability frameworks.
+- **Agro Intelligence:** Precision crop monitoring, automated microclimate sensing, and yield optimization algorithms.
+- **Aerial Analytics & Drone Telemetry:** High-resolution geospatial mapping, aerial multispectral survey pipelines, and remote sensing.
+- **Biomedical & Surgical Systems:** Critical healthcare engineering and specialized diagnostic instruments.
 
 ---
 
-## 🏗️ Portal Structure & Navigation
+## Portal Structure & Navigation
 
 ```mermaid
 flowchart TD
-    subgraph Portal["🌌 Kamakhya Digital Portal"]
-        Hero["🚀 Hero Section<br/>'Thinking Beyond the Stars'"]
-        About["🏢 About Kamakhya<br/>Vision, Mission & National Impact"]
-        Services["⚡ Core Technology Domains"]
-        Projects["🛰️ Innovation & Engineering Projects"]
-        Leadership["👥 Executive Leadership & Advisory"]
-        Contact["📬 Inquiries & Partnerships"]
+    subgraph Portal["Kamakhya Digital Portal"]
+        Hero["Hero Section<br/>'Thinking Beyond the Stars'"]
+        About["About Kamakhya<br/>Vision, Mission & National Impact"]
+        Services["Core Technology Domains"]
+        Projects["Innovation & Engineering Projects"]
+        Leadership["Executive Leadership & Advisory"]
+        Contact["Inquiries & Partnerships"]
 
         Hero --> About --> Services --> Projects --> Leadership --> Contact
     end
 
-    subgraph TechDomains["🔬 Technological Disciplines"]
+    subgraph TechDomains["Technological Disciplines"]
         Services --> S1[Space Technology]
         Services --> S2[Agro Intelligence]
         Services --> S3[Aerial Analytics & UAV]
@@ -57,15 +57,15 @@ flowchart TD
 
 ---
 
-## 🎨 Design Philosophy
+## Design Philosophy
 
 - **Aerospace Minimalist Visuals:** Deep obsidian and carbon backgrounds accentuated with subtle astronomical gradients.
 - **Zero-Dependency Lightweight Core:** Built purely with semantic HTML5, modern vanilla CSS (Flexbox & CSS Grid), and unobtrusive vanilla JavaScript.
-- **Mobile-Responsive Architecture:** Dynamic hamburger menu transitions, fluid type scales, and touch-optimized navigation targets.
+- **Mobile-Responsive Architecture:** Dynamic navigation menu transitions, fluid type scales, and touch-optimized layout elements.
 
 ---
 
-## 💻 Tech Stack
+## Tech Stack
 
 - **Markup:** Semantic HTML5 (`index.html`)
 - **Styling:** Vanilla CSS3 with custom variables, smooth scrolling, and media queries (`style.css`)
@@ -73,7 +73,7 @@ flowchart TD
 
 ---
 
-## 🚀 Quickstart
+## Quickstart
 
 No build steps or package managers required. Simply clone and open:
 
@@ -86,7 +86,7 @@ cd kamakhyaaerospace-site
 python3 -m http.server 8080
 ```
 
-Open `http://localhost:8080` or simply double-click `index.html` to preview directly in your browser.
+Open `http://localhost:8080` or simply open `index.html` directly in your browser.
 
 ---
 
